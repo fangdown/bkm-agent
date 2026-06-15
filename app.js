@@ -271,6 +271,7 @@ form.addEventListener("submit", async event => {
   } catch (error) {
     pending.remove();
     addMessage("assistant error", String(error));
+    input.value = message;
   } finally {
     if (!finished) {
       input.disabled = false;
