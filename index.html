@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>宝可梦队伍策略师</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="chat">
+      <header>
+        <h1 class="brand-title"><img src="/favicon.svg" alt="">宝可梦队伍策略师</h1>
+      </header>
+
+      <div id="messages" class="messages"></div>
+
+      <form id="chatForm" class="composer">
+        <input id="messageInput" autocomplete="off" aria-label="对战需求" placeholder="描述你的对战需求或替换偏好">
+        <button type="submit" aria-label="发送">↑</button>
+      </form>
+    </section>
+
+    <aside class="team-panel">
+      <section>
+        <h2>推荐队伍</h2>
+        <div id="teamGrid" class="team-grid empty">等待推荐</div>
+      </section>
+
+      <section>
+        <h2>属性分析</h2>
+        <ul id="typeAnalysis" class="analysis"></ul>
+      </section>
+    </aside>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

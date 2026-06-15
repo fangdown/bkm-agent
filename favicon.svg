@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="宝可梦队伍策略师">
+  <defs>
+    <linearGradient id="red" x1="10" y1="8" x2="54" y2="32">
+      <stop stop-color="#ff4d2e"/>
+      <stop offset="1" stop-color="#d9270a"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="13" y1="45" x2="52" y2="55">
+      <stop stop-color="#2a75bb"/>
+      <stop offset="1" stop-color="#15579a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="28" fill="#ffffff" stroke="#17202a" stroke-width="4"/>
+  <path d="M6 31a26 26 0 0 1 52 0H6Z" fill="url(#red)"/>
+  <path d="M8 37h48a26 26 0 0 1-48 0Z" fill="url(#blue)" opacity=".12"/>
+  <path d="M5 31h54v8H5z" fill="#17202a"/>
+  <circle cx="32" cy="35" r="11" fill="#ffffff" stroke="#17202a" stroke-width="4"/>
+  <circle cx="32" cy="35" r="5" fill="#ffcb05"/>
+  <path d="M43 12 46 20 54 23 46 26 43 34 40 26 32 23 40 20 43 12Z" fill="#ffcb05" stroke="#17202a" stroke-width="2" stroke-linejoin="round"/>
+</svg>
